@@ -1,0 +1,5 @@
+{
+  "name": "ShopSphere - Online Marketplace",
+  "description": "A complete online store application for buyers and sellers, featuring product management, a shopping cart, and Razorpay payment integration. Includes an AI-powered tool for sellers to generate product descriptions.",
+  "requestFramePermissions": []
+}
